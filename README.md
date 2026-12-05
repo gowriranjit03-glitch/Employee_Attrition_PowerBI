@@ -20,7 +20,7 @@ An interactive Power BI dashboard that analyses employee attrition and retention
 | Item | Detail |
 |------|--------|
 | Records | About 74,000 employees (one row per employee) |
-| Source | [[Dataset]](https://www.kaggle.com/datasets/saurabhbadole/hr-employee-attrition) |
+| Source | [[Employee Attrition Dataset]](https://www.kaggle.com/datasets/saurabhbadole/hr-employee-attrition) |
 | Raw columns | Employee ID, age, gender, education level, marital status, number of dependents, company size, job role, job level, monthly income, years at company, number of promotions, distance from home, overtime, remote work, work-life balance, job satisfaction, performance rating, leadership opportunities, innovation opportunities, company reputation, employee recognition, attrition |
 
 ## Data Model (Star Schema)
